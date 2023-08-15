@@ -7,17 +7,17 @@ Up-to-date versions: 1.18.2, 1.19.2, 1.20-1.20.1
 ## Configuration: 
 The Graveyard comes with a config file, located in .minecraft/config/graveyard folder.
 
-## Structures:
+### Structures:
 Each structure can be enabled/disabled in the config file.
 Changing the frequency, spacing or separation of structures requires the use of a datapack.
 Changing the generation biomes of structures requires the use of a datapack.
 
-## Mobs:
+### Mobs:
 Ghouls, Revenants, Nightmares and Skeleton Creepers spawn naturally. Their spawn weight and group size can be configured in the config file.
 Each mob can be set to burn/not burn in sunlight and to take damage from wither roses in the config file.
 Changing the spawn biomes of naturally spawning mobs requires the use of a datapack.
 
-## Horde:
+### Horde:
 An random event happening at night, where a large group of ghouls and revenants OR undead illagers spawn.
 The size of the spawning group and its frequency can be set in the config file. It can also be disabled.
 
